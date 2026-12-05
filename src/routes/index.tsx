@@ -9,7 +9,7 @@ import song from "@/assets/wedding-song.mp3";
 import envelopeBackground from "@/assets/envelope-background.webp";
 import envelopeCover from "@/assets/envelope-cover.webp";
 import stringDecoration from "@/assets/string-decoration.webp";
-import weddingPhoto from "@/assets/wedding-photo.png";
+import weddingPhoto from "@/assets/wedding-photo.jpg";
 export const Route = createFileRoute("/")({
 head: () => ({
   meta: [
@@ -455,7 +455,9 @@ return (
           Rasheed & Zeenath
         </p>
       </div>
-
+<p className="mt-2 text-xs leading-relaxed text-cocoa sm:text-sm">
+  Cholakkal house,irumbuchola,po AR Nagar
+</p>
       <p className="mb-3 mt-6 font-script text-3xl leading-none text-gold-text sm:text-4xl">
         &amp;
       </p>
@@ -473,7 +475,9 @@ return (
           Jashimudheen MT & Sajeena Mol Pt
         </p>
       </div>
-
+<p className="mt-2 text-xs leading-relaxed text-cocoa sm:text-sm">
+  Manayam Thodi (H) Vengara, Po Vengara Malappuram
+</p>
       <Divider />
 
       {/* Wedding Venue */}
