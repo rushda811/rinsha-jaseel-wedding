@@ -14,7 +14,7 @@ export const Route = createFileRoute("/")({
 head: () => ({
   meta: [
     {
-      title: " Rinsha & Rinsha | Together Forever",
+      title: " Rinsha & Jaseel | Together Forever",
     },
     {
       name: "description",
@@ -23,7 +23,7 @@ head: () => ({
     },
     {
       property: "og:title",
-      content: "Fathima Rinsha & Fathima Rinsha",
+      content: "Fathima Rinsha & Mohamed Jaseel",
     },
     {
       property: "og:description",
@@ -36,11 +36,11 @@ head: () => ({
     },
     {
       property: "og:url",
-      content: "https:// Rinsha-Rinsha-wedding.vercel.app/",
+      content: "https:// Rinsha-Jaseel-wedding.vercel.app/",
     },
     {
       property: "og:image",
-      content: "https:// Rinsha-Rinsha-wedding.vercel.app/wedding-preview.png",
+      content: "https:// Rinsha-Jaseel-wedding.vercel.app/wedding-preview.png",
     },
     {
       property: "og:image:width",
@@ -56,7 +56,7 @@ head: () => ({
     },
     {
       name: "twitter:title",
-      content: "Fathima Rinsha & Fathima Rinsha",
+      content: "Fathima Rinsha & Mohamed Jaseel",
     },
     {
       name: "twitter:description",
@@ -64,7 +64,7 @@ head: () => ({
     },
     {
       name: "twitter:image",
-      content: "https:// Rinsha-Rinsha-wedding.vercel.app/wedding-preview.png",
+      content: "https:// Rinsha-Jaseel-wedding.vercel.app/wedding-preview.png",
     },
   ],
 }),
@@ -115,9 +115,9 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
         <Card className="!bg-cream py-16 transition-transform duration-500 group-hover:-translate-y-1">
           <Flowers left={flower2} right={flower2b} />
           <p className="text-xs font-semibold tracking-[0.4em] text-cocoa">TOGETHER WITH THEIR FAMILIES</p>
-          <h1 className="my-6 font-script text-6xl text-cocoa"> Rinsha &amp; Rinsha </h1>
+          <h1 className="my-6 font-script text-6xl text-cocoa"> Rinsha &amp; Jaseel </h1>
           <p className="font-semibold tracking-[0.25em] text-cocoa"><p className="font-semibold tracking-[0.2em] text-cocoa">
-   20 December 2026
+   01 January 2027
 </p></p>
           <Divider />
           <p className="font-serif text-xl font-medium italic text-cocoa">Cordially Invites</p>
@@ -389,10 +389,10 @@ return (
       </h1>
       <p className="my-2 font-script text-4xl text-gold">&amp;</p>
       <h2 className="font-script text-5xl text-cocoa sm:text-7xl">
-        Fathima Rinsha
+        Mohamed Jaseel
       </h2>
 <p className="mt-5 text-xl font-bold tracking-[0.35em] text-[#554438] sm:text-2xl">
-  20 · 12 · 2026
+  09 · 01 · 2027
 </p>
     </div>
   </div>
@@ -438,7 +438,7 @@ return (
         &amp;
       </p>
       <p className="font-script text-5xl text-cocoa sm:text-7xl">
-        Fathima Rinsha
+        Mohamed Jaseel
       </p>
     </div>
 
