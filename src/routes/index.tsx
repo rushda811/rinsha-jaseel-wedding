@@ -64,7 +64,7 @@ head: () => ({
     },
     {
       name: "twitter:image",
-      content: "https:// Rinsha-Jaseel-wedding.vercel.app/wedding-preview.png",
+      content: "https://Rinsha-Jaseel-wedding.vercel.app/wedding-preview.png",
     },
   ],
 }),
