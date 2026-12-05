@@ -71,8 +71,8 @@ head: () => ({
   component: Index,
 });
 
-const WEDDING = new Date("2026-12-20T11:00:00");
-const MAPS = "https://maps.app.goo.gl/Tv9TN5FMH2zfWFrE9";
+const WEDDING = new Date("2027-01-09T11:00:00");
+const MAPS = "https://maps.app.goo.gl/3KLsPS6UZ8rEwHJp8";
 
 function Flowers({ left, right, faded }: { left: string; right: string; faded?: boolean }) {
   const o = faded ? "opacity-80" : "opacity-100";
@@ -101,9 +101,19 @@ const Divider = () => <div className="mx-auto my-6 h-px w-24 bg-gold/60" />;
 function DateBlock({ time }: { time: string }) {
   return (
     <div className="mt-4 flex items-center justify-center gap-5 text-cocoa">
-      <div className="text-right text-sm tracking-[0.2em]"><div>AT {time}</div><div>SUNDAY</div></div>
-      <div className="border-x border-gold/60 px-5 font-serif text-5xl">20</div>
-      <div className="text-left text-sm tracking-[0.2em]"><div>DECEMBER</div><div>2026</div></div>
+      <div className="text-right text-sm tracking-[0.2em]">
+        <div>AT {time}</div>
+        <div>SATURDAY</div>
+      </div>
+
+      <div className="border-x border-gold/60 px-5 font-serif text-5xl">
+        09
+      </div>
+
+      <div className="text-left text-sm tracking-[0.2em]">
+        <div>JANUARY</div>
+        <div>2027</div>
+      </div>
     </div>
   );
 }
@@ -117,7 +127,7 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
           <p className="text-xs font-semibold tracking-[0.4em] text-cocoa">TOGETHER WITH THEIR FAMILIES</p>
           <h1 className="my-6 font-script text-6xl text-cocoa"> Rinsha &amp; Jaseel </h1>
           <p className="font-semibold tracking-[0.25em] text-cocoa"><p className="font-semibold tracking-[0.2em] text-cocoa">
-   01 January 2027
+   09 January 2027
 </p></p>
           <Divider />
           <p className="font-serif text-xl font-medium italic text-cocoa">Cordially Invites</p>
@@ -193,12 +203,12 @@ function Countdown() {
 }
 
 function Calendar() {
-  // December 2026
-  const offset = new Date(2026, 11, 1).getDay();
-  const cells = [
-    ...Array(offset).fill(null),
-    ...Array.from({ length: 31 }, (_, i) => i + 1),
-  ];
+// January 2027
+const offset = new Date(2027, 0, 1).getDay();
+const cells = [
+  ...Array(offset).fill(null),
+  ...Array.from({ length: 31 }, (_, i) => i + 1),
+];
 
   return (
     <div className="relative mx-auto max-w-md rounded-[2rem] border border-gold/50 bg-cream px-6 py-10 text-center shadow-lg">
@@ -214,9 +224,8 @@ function Calendar() {
         aria-hidden
         className="pointer-events-none absolute -bottom-14 -right-12 w-28 sway sm:-right-20 sm:w-40"
       />
-
-      <p className="font-script text-4xl text-cocoa">December</p>
-      <p className="mb-6 tracking-[0.4em] text-gold">2026</p>
+<p className="font-script text-4xl text-cocoa">January</p>
+<p className="mb-6 tracking-[0.4em] text-gold">2027</p>
 
       <div className="grid grid-cols-7 gap-y-3 text-base text-cocoa">
         {["S", "M", "T", "W", "T", "F", "S"].map((d, i) => (
@@ -227,7 +236,7 @@ function Calendar() {
 
         {cells.map((c, i) => (
           <div key={i} className="relative flex h-10 items-center justify-center">
-            {c === 20 ? (
+            {c === 9 ? (
               <span className="relative flex h-10 w-10 items-center justify-center">
                 <svg
                   viewBox="0 0 24 24"
