@@ -36,11 +36,11 @@ head: () => ({
     },
     {
       property: "og:url",
-      content: "https://rinsha-Jaseel-wedding.vercel.app/",
+      content: "https://rinsha-jaseel-wedding.vercel.app/",
     },
     {
       property: "og:image",
-      content: "https://rinsha-Jaseel-wedding.vercel.app/wedding-preview.png",
+      content: "https://rinsha-jaseel-wedding.vercel.app/wedding-preview.png",
     },
     {
       property: "og:image:width",
@@ -64,7 +64,7 @@ head: () => ({
     },
     {
       name: "twitter:image",
-      content: "https://Rinsha-Jaseel-wedding.vercel.app/wedding-preview.png",
+      content: "https://rinsha-jaseel-wedding.vercel.app/wedding-preview.png",
     },
   ],
 }),
