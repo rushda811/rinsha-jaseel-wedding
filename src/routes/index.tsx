@@ -399,73 +399,92 @@ return (
 </header>
 
 
+
 <div ref={ceremonyRef}>
   <Section>
     <Card>
       <Flowers left={flower2} right={flower8} />
 
-    <h2 className="mt-2 mb-5 font-script text-5xl text-cocoa sm:mb-8 sm:text-7xl">
-      Ceremony Info
-    </h2>
+      <h2 className="mt-2 mb-5 font-script text-5xl text-cocoa sm:mb-8 sm:text-7xl">
+        Ceremony Info
+      </h2>
 
-    {/* Parents */}
-    <div className="grid grid-cols-2 gap-3 text-sm font-semibold leading-relaxed text-[#554438] sm:gap-4 sm:text-lg">
-      <p>
-        Mr. &amp; Mrs.<br />
-        Rasheed<br />
-        Zeenath
+      {/* Islamic Quote */}
+      <div className="mx-auto mt-6 max-w-lg px-2 sm:mt-10">
+        <p
+          className="font-serif text-2xl leading-[2] text-gold-text sm:text-3xl sm:leading-[2.1]"
+          dir="rtl"
+        >
+          وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ
+          أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا
+        </p>
+
+        <p className="mt-5 font-serif text-base italic leading-relaxed text-muted-foreground sm:text-lg">
+          “And among His signs is that He created for you spouses
+          from among yourselves so that you may find comfort in them.”
+        </p>
+      </div>
+
+      <Divider />
+
+      {/* Wedding Announcement */}
+      <p className="mt-6 font-script text-2xl leading-snug text-gold-text sm:mt-8 sm:text-3xl">
+        With hearts full of happiness
+        we announce our wedding
       </p>
-      <p>
-        Mr. &amp; Mrs.<br />
-        Jashimudheen MT<br />
-        Sajeena Mol Pt
-      </p>
-    </div>
 
-    {/* Wedding message */}
-    <p className="mt-6 text-base font-medium italic leading-relaxed text-[#554438] sm:mt-10 sm:text-xl">
-      Bismillah. A beautiful beginning, a blessed union
-      <br />
-      and a lifetime of love, Insha'Allah.
-    </p>
-
-    {/* Couple names */}
-    <div className="mt-5 sm:mt-8">
-      <p className="font-script text-5xl text-cocoa sm:text-7xl">
+      {/* Bride */}
+      <h3 className="mt-6 font-script text-4xl leading-tight text-rose sm:text-5xl md:text-6xl">
         Fathima Rinsha
-      </p>
-      <p className="my-1 font-script text-3xl text-[#A88B68] sm:text-4xl">
+      </h3>
+
+      <div className="mt-2 font-serif">
+        <p className="text-xs uppercase tracking-[0.2em] text-gold-text">
+          Daughter of
+        </p>
+        <p className="mt-1 text-sm sm:text-base">
+          Rasheed & Zeenath
+        </p>
+      </div>
+
+      <p className="mb-3 mt-6 font-script text-3xl leading-none text-gold-text sm:text-4xl">
         &amp;
       </p>
-      <p className="font-script text-5xl text-cocoa sm:text-7xl">
+
+      {/* Groom */}
+      <h3 className="font-script text-4xl leading-tight text-rose sm:text-5xl md:text-6xl">
         Mohamed Jaseel
-      </p>
-    </div>
+      </h3>
 
-    <Divider />
+      <div className="mt-2 font-serif">
+        <p className="text-xs uppercase tracking-[0.2em] text-gold-text">
+          Son of
+        </p>
+        <p className="mt-1 text-sm sm:text-base">
+          Jashimudheen MT & Sajeena Mol Pt
+        </p>
+      </div>
 
-    {/* Venue and ceremony */}
-    <div className="mt-5 text-center sm:mt-6">
-      <p className="font-serif text-xs font-semibold tracking-[0.35em] text-[#927653] sm:text-base sm:tracking-[0.4em]">
-        WEDDING CEREMONY
-      </p>
+      <Divider />
 
-      <div className="mx-auto my-3 h-px w-16 bg-[#B69A76] sm:my-4 sm:w-20" />
+      {/* Wedding Venue */}
+      <div className="mt-5 text-center sm:mt-6">
+        <p className="font-serif text-xs font-semibold tracking-[0.35em] text-gold sm:text-base">
+          WEDDING CEREMONY
+        </p>
 
-      <p className="font-serif text-2xl font-semibold tracking-wide text-[#554438] sm:text-4xl">
-        Cee Pee Convention Centre
-      </p>
+        <div className="mx-auto my-3 h-px w-16 bg-gold sm:my-4 sm:w-20" />
 
-      <p className="mt-1 text-base font-medium tracking-[0.15em] text-[#927653] sm:mt-2 sm:text-xl sm:tracking-[0.18em]">
-        
-      </p>
+        <p className="font-serif text-2xl font-semibold tracking-wide text-cocoa sm:text-4xl">
+          Cee Pee Convention Centre
+        </p>
 
-      <DateBlock time="11:00 AM" />
-    </div>
+        <DateBlock time="11:00 AM" />
+      </div>
 
-    <Divider />
-  </Card>
-</Section>
+      <Divider />
+    </Card>
+  </Section>
 </div>
       <Section>
         <div className="mx-auto max-w-2xl text-center">
