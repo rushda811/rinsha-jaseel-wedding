@@ -71,7 +71,7 @@ head: () => ({
   component: Index,
 });
 
-const WEDDING = new Date("2027-01-09T11:00:00");
+const WEDDING = new Date("2027-01-09T10:30:00");
 const MAPS = "https://maps.app.goo.gl/3KLsPS6UZ8rEwHJp8";
 
 function Flowers({ left, right, faded }: { left: string; right: string; faded?: boolean }) {
@@ -98,8 +98,7 @@ const Label = ({ children }: { children: ReactNode }) => (
 );
 const Divider = () => <div className="mx-auto my-6 h-px w-24 bg-gold/60" />;
 
-function DateBlock({ time }: { time: string }) {
-  return (
+function DateBlock() {  return (
     <div className="mt-4 flex items-center justify-center gap-5 text-cocoa">
       <div className="text-right text-sm tracking-[0.2em]">
         <div>10:30 AM – 3:00 PM</div>
@@ -126,9 +125,9 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
           <Flowers left={flower2} right={flower2b} />
           <p className="text-xs font-semibold tracking-[0.4em] text-cocoa">TOGETHER WITH THEIR FAMILIES</p>
           <h1 className="my-6 font-script text-6xl text-cocoa"> Rinsha &amp; Jaseel </h1>
-          <p className="font-semibold tracking-[0.25em] text-cocoa"><p className="font-semibold tracking-[0.2em] text-cocoa">
-   09 January 2027
-</p></p>
+    <p className="font-semibold tracking-[0.2em] text-cocoa">
+  09 January 2027
+</p>
           <Divider />
           <p className="font-serif text-xl font-medium italic text-cocoa">Cordially Invites</p>
           <p className="mt-8 animate-pulse text-sm font-semibold tracking-[0.3em] text-cocoa">TAP TO OPEN</p>
@@ -245,7 +244,7 @@ const cells = [
                   <path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4 6.4 4c2.4 0 4 1.4 5.6 3.3C13.6 5.4 15.2 4 17.6 4 21.7 4 23.6 8.4 22 11.7 19.5 16.4 12 21 12 21z" />
                 </svg>
                 <span className="relative -mt-1 font-semibold text-cream">
-                  20
+                  09
                 </span>
               </span>
             ) : (
@@ -492,7 +491,7 @@ return (
           Cee Pee Convention Centre
         </p>
 
-        <DateBlock time="" />
+        <DateBlock/>
       </div>
 
       <Divider />
@@ -526,7 +525,7 @@ return (
     {/* Google Map */}
     <div className="mt-8 overflow-hidden rounded-2xl border-2 border-[#B69A76] shadow-lg">
       <iframe
-        src="https://maps.google.com/maps?q=MM%20Palace%2C%20&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        src="https://maps.app.goo.gl/3KLsPS6UZ8rEwHJp8"
         width="100%"
         height="300"
         style={{ border: 0 }}
