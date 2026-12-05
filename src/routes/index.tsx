@@ -125,9 +125,9 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
           <Flowers left={flower2} right={flower2b} />
           <p className="text-xs font-semibold tracking-[0.4em] text-cocoa">TOGETHER WITH THEIR FAMILIES</p>
           <h1 className="my-6 font-script text-6xl text-cocoa"> Rinsha &amp; Jaseel </h1>
-    <p className="font-semibold tracking-[0.2em] text-cocoa">
+    <h1 className="font-semibold tracking-[0.2em] text-cocoa">
   09 January 2027
-</p>
+</h1>
           <Divider />
           <p className="font-serif text-xl font-medium italic text-cocoa">Cordially Invites</p>
           <p className="mt-8 animate-pulse text-sm font-semibold tracking-[0.3em] text-cocoa">TAP TO OPEN</p>
@@ -427,7 +427,7 @@ return (
           أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا
         </p>
 
-        <p className="mt-5 font-serif text-base italic leading-relaxed text-muted-foreground sm:text-lg">
+        <p className="mt-5 font-serif text-base italic leading-relaxed  sm:text-lg">
           “And among His signs is that He created for you spouses
           from among yourselves so that you may find comfort in them.”
         </p>
@@ -524,16 +524,16 @@ return (
 
     {/* Google Map */}
     <div className="mt-8 overflow-hidden rounded-2xl border-2 border-[#B69A76] shadow-lg">
-      <iframe
-        src="https://maps.app.goo.gl/3KLsPS6UZ8rEwHJp8"
-        width="100%"
-        height="300"
-        style={{ border: 0 }}
-        loading="lazy"
-        allowFullScreen
-        referrerPolicy="no-referrer-when-downgrade"
-        title="MM Palace  Google Map"
-      />
+<iframe
+  src="https://www.google.com/maps?q=Cee+Pee+Convention+Centre&output=embed"
+  width="100%"
+  height="300"
+  style={{ border: 0 }}
+  loading="lazy"
+  allowFullScreen
+  referrerPolicy="no-referrer-when-downgrade"
+  title="Cee Pee Convention Centre Google Map"
+/>
     </div>
 
     <a
