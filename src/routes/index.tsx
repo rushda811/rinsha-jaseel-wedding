@@ -14,7 +14,7 @@ export const Route = createFileRoute("/")({
 head: () => ({
   meta: [
     {
-      title: "Safvan & Minha | Together Forever",
+      title: " Rinsha & Rinsha | Together Forever",
     },
     {
       name: "description",
@@ -23,7 +23,7 @@ head: () => ({
     },
     {
       property: "og:title",
-      content: "Mohammed Safvan & Minha Fathima",
+      content: "Fathima Rinsha & Fathima Rinsha",
     },
     {
       property: "og:description",
@@ -36,11 +36,11 @@ head: () => ({
     },
     {
       property: "og:url",
-      content: "https://safvan-minha-wedding.vercel.app/",
+      content: "https:// Rinsha-Rinsha-wedding.vercel.app/",
     },
     {
       property: "og:image",
-      content: "https://safvan-minha-wedding.vercel.app/wedding-preview.png",
+      content: "https:// Rinsha-Rinsha-wedding.vercel.app/wedding-preview.png",
     },
     {
       property: "og:image:width",
@@ -56,7 +56,7 @@ head: () => ({
     },
     {
       name: "twitter:title",
-      content: "Mohammed Safvan & Minha Fathima",
+      content: "Fathima Rinsha & Fathima Rinsha",
     },
     {
       name: "twitter:description",
@@ -64,7 +64,7 @@ head: () => ({
     },
     {
       name: "twitter:image",
-      content: "https://safvan-minha-wedding.vercel.app/wedding-preview.png",
+      content: "https:// Rinsha-Rinsha-wedding.vercel.app/wedding-preview.png",
     },
   ],
 }),
@@ -115,7 +115,7 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
         <Card className="!bg-cream py-16 transition-transform duration-500 group-hover:-translate-y-1">
           <Flowers left={flower2} right={flower2b} />
           <p className="text-xs font-semibold tracking-[0.4em] text-cocoa">TOGETHER WITH THEIR FAMILIES</p>
-          <h1 className="my-6 font-script text-6xl text-cocoa">Safvan &amp; Minha </h1>
+          <h1 className="my-6 font-script text-6xl text-cocoa"> Rinsha &amp; Rinsha </h1>
           <p className="font-semibold tracking-[0.25em] text-cocoa"><p className="font-semibold tracking-[0.2em] text-cocoa">
    20 December 2026
 </p></p>
@@ -385,11 +385,11 @@ return (
     {/* Names below the envelope */}
     <div className="mt-16 text-center">
       <h1 className="font-script text-5xl text-cocoa sm:text-7xl">
-        Mohammed Safvan
+        Fathima Rinsha
       </h1>
       <p className="my-2 font-script text-4xl text-gold">&amp;</p>
       <h2 className="font-script text-5xl text-cocoa sm:text-7xl">
-        Minha Fathima
+        Fathima Rinsha
       </h2>
 <p className="mt-5 text-xl font-bold tracking-[0.35em] text-[#554438] sm:text-2xl">
   20 · 12 · 2026
@@ -412,13 +412,13 @@ return (
     <div className="grid grid-cols-2 gap-3 text-sm font-semibold leading-relaxed text-[#554438] sm:gap-4 sm:text-lg">
       <p>
         Mr. &amp; Mrs.<br />
-        Moosakutty<br />
-        Ummu Salma
+        Rasheed<br />
+        Zeenath
       </p>
       <p>
         Mr. &amp; Mrs.<br />
-        Mujeeb<br />
-        Riyasa
+        Jashimudheen MT<br />
+        Sajeena Mol Pt
       </p>
     </div>
 
@@ -432,13 +432,13 @@ return (
     {/* Couple names */}
     <div className="mt-5 sm:mt-8">
       <p className="font-script text-5xl text-cocoa sm:text-7xl">
-        Mohammed Safvan
+        Fathima Rinsha
       </p>
       <p className="my-1 font-script text-3xl text-[#A88B68] sm:text-4xl">
         &amp;
       </p>
       <p className="font-script text-5xl text-cocoa sm:text-7xl">
-        Minha Fathima
+        Fathima Rinsha
       </p>
     </div>
 
@@ -453,11 +453,11 @@ return (
       <div className="mx-auto my-3 h-px w-16 bg-[#B69A76] sm:my-4 sm:w-20" />
 
       <p className="font-serif text-2xl font-semibold tracking-wide text-[#554438] sm:text-4xl">
-        M M Palace
+        Cee Pee Convention Centre
       </p>
 
       <p className="mt-1 text-base font-medium tracking-[0.15em] text-[#927653] sm:mt-2 sm:text-xl sm:tracking-[0.18em]">
-        KUTTIPPALA
+        
       </p>
 
       <DateBlock time="11:00 AM" />
@@ -484,24 +484,24 @@ return (
     <Label>WEDDING RECEPTION VENUE</Label>
 
     <p className="font-script text-5xl text-cocoa sm:text-6xl">
-      M M Palace
+      Cee Pee Convention Centre
     </p>
 
     <p className="mt-2 text-lg font-semibold tracking-[0.2em] text-[#554438]">
-      Kuttippala
+      
     </p>
 
     {/* Google Map */}
     <div className="mt-8 overflow-hidden rounded-2xl border-2 border-[#B69A76] shadow-lg">
       <iframe
-        src="https://maps.google.com/maps?q=MM%20Palace%2C%20Kuttippala&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        src="https://maps.google.com/maps?q=MM%20Palace%2C%20&t=&z=15&ie=UTF8&iwloc=&output=embed"
         width="100%"
         height="300"
         style={{ border: 0 }}
         loading="lazy"
         allowFullScreen
         referrerPolicy="no-referrer-when-downgrade"
-        title="MM Palace Kuttippala Google Map"
+        title="MM Palace  Google Map"
       />
     </div>
 
