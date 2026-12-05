@@ -455,7 +455,7 @@ return (
         </p>
       </div>
 <p className="mt-2 text-xs leading-relaxed text-cocoa sm:text-sm">
-  Cholakkal house,irumbuchola,po AR Nagar
+  Cholakkal house, irumbuchola, po AR Nagar
 </p>
       <p className="mb-3 mt-6 font-script text-3xl leading-none text-gold-text sm:text-4xl">
         &amp;
