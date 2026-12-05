@@ -102,7 +102,7 @@ function DateBlock({ time }: { time: string }) {
   return (
     <div className="mt-4 flex items-center justify-center gap-5 text-cocoa">
       <div className="text-right text-sm tracking-[0.2em]">
-        <div>AT {time}</div>
+        <div>10:30 AM – 3:00 PM</div>
         <div>SATURDAY</div>
       </div>
 
@@ -488,7 +488,7 @@ return (
           Cee Pee Convention Centre
         </p>
 
-        <DateBlock time="11:00 AM" />
+        <DateBlock time="" />
       </div>
 
       <Divider />
