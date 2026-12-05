@@ -101,7 +101,7 @@ const Divider = () => <div className="mx-auto my-6 h-px w-24 bg-gold/60" />;
 function DateBlock() {  return (
     <div className="mt-4 flex items-center justify-center gap-5 text-cocoa">
       <div className="text-right text-m tracking-[0.2em]">
-        <div>10:30 AM – 3:00 PM</div>
+        <div>10:30 AM </div>
         <div>SATURDAY</div>
       </div>
 
